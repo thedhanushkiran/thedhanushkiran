@@ -62,7 +62,7 @@
 ### Languages
 ![Python](https://img.shields.io/badge/Python-CC0000?style=for-the-badge&logo=python&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-CC0000?style=for-the-badge&logo=javascript&logoColor=white)
-![C++](https://img.shields.io/badge/C++-CC0000?style=for-the-badge&logo=cplusplus&logoColor=white)
+![C](https://img.shields.io/badge/C++-CC0000?style=for-the-badge&logo=c&logoColor=white)
 ![Bash](https://img.shields.io/badge/Bash-CC0000?style=for-the-badge&logo=gnubash&logoColor=white)
 
 ### Security Tools
